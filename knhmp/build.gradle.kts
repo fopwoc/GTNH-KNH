@@ -30,8 +30,8 @@ dependencies {
     implementation("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
     implementation("org.jetbrains.kotlin:kotlin-gradle-plugin-idea:2.4.21")
     // Only the APIs, to configure the plugins; the consuming build picks their versions.
-    compileOnly("com.diffplug.spotless:spotless-plugin-gradle:8.10.2")
-    compileOnly("dev.detekt:detekt-gradle-plugin:2.0.0-alpha.6")
+    compileOnly("com.diffplug.spotless:spotless-plugin-gradle:8.12.0")
+    compileOnly("dev.detekt:detekt-gradle-plugin:2.0.0-alpha.7")
     testImplementation(gradleTestKit())
     testImplementation(kotlin("test"))
 }

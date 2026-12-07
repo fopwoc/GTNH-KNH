@@ -1,8 +1,8 @@
 [versions]
 jvmBytecode = "24"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # 1.12 carries Kotlin 2.4 metadata, which the GTNH island's 2.2 compiler cannot read.
-serialization = "1.11.0"
+serialization = "1.13.0"
 compose = "1.12.1"
 lifecycle = "2.11.0"
 navigation3 = "1.2.0"
